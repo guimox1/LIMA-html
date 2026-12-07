@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    /*cabeçalho*/
+}
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background-color: #04197f;
+    overflow: hidden;
+
+}
+li {
+    float: left;
+}
+a {
+    display: block;
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+a:hover {
+    background-color: rgb(0, 225, 165);
+    color: rgb(107, 106, 106);
+}
+/*centro*/
+body {
+    background: linear-gradient(to right, rgb(2, 110, 107), rgb(0, 55, 155));
+    color: white;
+}
+
+h1 {
+    text-align: center;
+}
+p {
+    text-align: left;
+    font-size: 20px;
+}
+
+    
+.link {
+    background-color: #04197f;
+    padding: 20px;
+    
+    display: flex;
+
+    
+}
+.link:hover{
+    background-color: rgb(0, 225, 165);
+    color: rgb(107, 106, 106);
+    color: black;
+}
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.github {
+    /* display: inline-block; */
+    width: 50%;
+}
+.sobre-mim {
+    background-color: #04197f;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 200px;
+    font-size: 20px;
+    max-width: 40%;
+    animation:forwards;
+    border-radius: 10px; 
+}
+
+.contato {
+    background-color: #04197f;
+    padding: 0;
+    margin: 0;
+    background-color: #04197f;
+    overflow: hidden;
+}
